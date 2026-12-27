@@ -2,10 +2,10 @@
 
 A Flutter front end for a photo-animation service: pick a "driving" video and a portrait photo, and send both to a backend that animates the portrait to follow the motion in the video.
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
-![Platform](https://img.shields.io/badge/platform-Android%20%7C%20iOS-lightgrey)
-![License](https://img.shields.io/badge/license-MIT-green)
+![Flutter](.github/badges/flutter.svg)
+![Dart](.github/badges/dart.svg)
+![Platform](.github/badges/platform-android-ios.svg)
+![License](.github/badges/license-mit.svg)
 
 > Prototype. This repo contains only the mobile client. The animation backend is not included, and the app currently prints the server's response to the console rather than showing the result.
 
